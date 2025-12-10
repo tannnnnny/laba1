@@ -1,0 +1,45 @@
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreBLL.deps.json
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreBLL.dll
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreBLL.pdb
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreDAL.dll
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreDAL.pdb
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.csproj.AssemblyReference.cache
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.AssemblyInfoInputs.cache
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.AssemblyInfo.cs
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.csproj.CoreCompileInputs.cache
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.csproj.Up2Date
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.dll
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\refint\StoreBLL.dll
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.pdb
+C:\Users\Тетяна\OneDrive\Desktop\draft\console-online-store\StoreBLL\obj\Debug\net8\ref\StoreBLL.dll
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreBLL.deps.json
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreBLL.dll
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreBLL.pdb
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreDAL.dll
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\bin\Debug\net8\StoreDAL.pdb
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.csproj.AssemblyReference.cache
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.AssemblyInfoInputs.cache
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.AssemblyInfo.cs
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.csproj.CoreCompileInputs.cache
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.csproj.Up2Date
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.dll
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\refint\StoreBLL.dll
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.pdb
+D:\Education\Semester5\Сучасні технолології\draft\console-online-store\StoreBLL\obj\Debug\net8\ref\StoreBLL.dll
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\bin\Debug\net8\StoreBLL.deps.json
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\bin\Debug\net8\StoreBLL.dll
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\bin\Debug\net8\StoreBLL.pdb
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\bin\Debug\net8\StoreDAL.dll
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\bin\Debug\net8\StoreDAL.pdb
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.csproj.AssemblyReference.cache
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.AssemblyInfoInputs.cache
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.AssemblyInfo.cs
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.csproj.CoreCompileInputs.cache
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.csproj.Up2Date
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.dll
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\refint\StoreBLL.dll
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\StoreBLL.pdb
+D:\Education\Semester5\Сучасні технолології\WebApplication5.1\console-online-store\StoreBLL\obj\Debug\net8\ref\StoreBLL.dll
